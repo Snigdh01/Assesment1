@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Next.js & build outputs
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+
+# Testing & coverage
+coverage/
+playwright-report/
+test-results/
+
+# Environment variables (never commit real secrets)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Python (for Assessments 05-06)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Logs & OS files
+logs/
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+*.zip

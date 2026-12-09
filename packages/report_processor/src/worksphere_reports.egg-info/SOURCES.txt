@@ -1,0 +1,8 @@
+pyproject.toml
+src/worksphere_reports/__init__.py
+src/worksphere_reports/streaming.py
+src/worksphere_reports.egg-info/PKG-INFO
+src/worksphere_reports.egg-info/SOURCES.txt
+src/worksphere_reports.egg-info/dependency_links.txt
+src/worksphere_reports.egg-info/top_level.txt
+tests/test_streaming.py

@@ -1,0 +1,5 @@
+task_id,organization_id,project_key,assignee,status,due_date,completed_at,cycle_hours
+tsk_01,org_acme,ACME,Priya Nair,done,2026-12-01,2026-11-30T15:00:00Z,14.5
+tsk_02,org_acme,ACME,Priya Nair,in_progress,2026-12-03,,0
+tsk_03,org_acme,COMP,Marcus Chen,todo,2026-12-20,,0
+tsk_north_01,org_northstar,NSLB,Hannah Brooks,done,2026-12-02,2026-12-01T10:00:00Z,9.0

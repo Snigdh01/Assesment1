@@ -1,0 +1,7 @@
+# WorkSphere Code Owners (Assessment 10)
+* @Snigdh01
+/apps/web/ @Snigdh01
+/apps/api/ @Snigdh01
+/packages/report_processor/ @Snigdh01
+/services/analytics/ @Snigdh01
+/.github/ @Snigdh01
